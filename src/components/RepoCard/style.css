@@ -1,0 +1,85 @@
+.repo-card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  padding: 1.5rem; /* p-6 */
+  background-color: var(--surface-container);
+  border-radius: var(--radius-md); /* rounded-lg */
+  transition: all 0.3s ease;
+  height: 100%; /* to align in grid */
+  min-height: 200px;
+}
+
+.repo-card:hover {
+  background-color: var(--surface-variant);
+}
+
+.repo-bookmark-btn {
+  position: absolute;
+  top: 1.5rem;
+  right: 1.5rem;
+  color: var(--on-surface-variant);
+  transition: color 0.2s ease;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.repo-bookmark-btn:hover {
+  color: var(--primary);
+}
+
+.repo-bookmark-btn .material-symbols-outlined {
+  font-size: 24px;
+}
+
+.repo-title {
+  color: var(--primary);
+  font-weight: 600;
+  margin-bottom: 0.5rem; /* mb-2 */
+  font-size: 1.125rem;
+  padding-right: 2rem; /* space for bookmark icon */
+  word-break: break-all;
+}
+
+.repo-title:hover {
+  text-decoration: underline;
+}
+
+.repo-desc {
+  margin-bottom: 1.5rem; /* mb-6 */
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  line-clamp: 2;
+  -webkit-box-orient: vertical;  
+  overflow: hidden;
+}
+
+.repo-stats-row {
+  margin-top: auto; /* mt-auto pushes to bottom */
+  display: flex;
+  align-items: center;
+  gap: 1rem; /* gap-4 */
+  color: var(--on-surface-variant);
+  font-size: 0.875rem; /* text-label-sm */
+  font-weight: 500;
+}
+
+.repo-stat-item {
+  display: flex;
+  align-items: center;
+  gap: 0.25rem; /* gap-1 */
+}
+
+/* Lang dot simulation */
+.lang-dot {
+  width: 0.625rem; /* w-2.5 */
+  height: 0.625rem; /* h-2.5 */
+  border-radius: var(--radius-full);
+  background-color: var(--secondary); /* Fallback */
+  margin-right: 0.125rem;
+}
+
+.stat-icon {
+  font-size: 16px; /* text-[16px] */
+}

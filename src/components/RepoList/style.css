@@ -1,0 +1,109 @@
+.repo-list-wrapper {
+  display: flex;
+  flex-direction: column;
+}
+
+.repo-controls-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 2.5rem; /* mb-10 */
+  padding-bottom: 1.5rem; /* pb-6 */
+  border-bottom: 1px solid color-mix(in srgb, var(--outline-variant) 10%, transparent);
+}
+
+.repo-controls-group {
+  display: flex;
+  align-items: center;
+  gap: 1rem; /* gap-4 */
+}
+
+.select-wrapper {
+  position: relative;
+}
+
+.custom-select {
+  appearance: none;
+  background-color: transparent;
+  border: 1px solid color-mix(in srgb, var(--outline-variant) 30%, transparent);
+  border-radius: var(--radius-md); /* rounded-lg */
+  padding: 0.5rem 2.5rem 0.5rem 1rem; /* px-4 py-2 pr-10 */
+  color: var(--on-surface-variant);
+  font-family: inherit;
+  font-size: 0.875rem; /* text-label-sm */
+  font-weight: 500;
+  outline: none;
+  cursor: pointer;
+  transition: border-color 0.2s ease;
+}
+
+.custom-select:focus {
+  border-color: color-mix(in srgb, var(--primary) 50%, transparent);
+}
+
+.custom-select option {
+  background-color: var(--surface-container-high);
+  color: var(--on-surface);
+}
+
+.select-icon {
+  position: absolute;
+  right: 0.75rem; /* right-3 */
+  top: 50%;
+  transform: translateY(-50%);
+  color: var(--on-surface-variant);
+  font-size: 18px !important;
+  pointer-events: none;
+}
+
+.repo-grid {
+  display: grid;
+  grid-template-columns: repeat(1, minmax(0, 1fr));
+  gap: 1.5rem; /* gap-6 */
+}
+
+@media (min-width: 768px) {
+  .repo-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (min-width: 1024px) {
+  .repo-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+.repo-pagination {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-top: 5rem; /* mt-20 */
+  gap: 2rem; /* gap-8 */
+}
+
+.pagination-btn {
+  display: flex;
+  align-items: center;
+  gap: 0.25rem; /* gap-1 */
+  color: var(--on-surface-variant);
+  font-size: 0.875rem;
+  font-weight: 500;
+}
+
+.pagination-btn:hover:not(:disabled) {
+  color: var(--on-surface);
+}
+
+.pagination-btn:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
+.pagination-btn .material-symbols-outlined {
+  font-size: 18px !important;
+}
+
+.page-indicator {
+  color: var(--on-surface-variant);
+}
