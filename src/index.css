@@ -2,9 +2,9 @@
 
 :root {
   --font-family: 'Inter', sans-serif;
-  
+
   --radius-sm: 0.25rem;
-  --radius-md: 0.5rem; 
+  --radius-md: 0.5rem;
   --radius-xl: 0.75rem;
   --radius-full: 9999px;
 
@@ -21,22 +21,22 @@
   --surface-container-high: #16202e;
   --surface-container-highest: #1a2637;
   --surface-variant: #1a2637;
-  
+
   --on-surface: #d9e6fd;
   --on-surface-variant: #9facc1;
-  
+
   --primary: #a2c9ff;
   --primary-container: #004882;
   --on-primary: #004176;
   --on-primary-container: #b4d2ff;
-  
+
   --secondary: #9c9ea4;
   --secondary-container: #393b40;
   --on-secondary-container: #bdbfc5;
-  
+
   --error: #ee7d77;
   --error-container: #7f2927;
-  
+
   --outline: #6a768a;
   --outline-variant: #3c495b;
 }
@@ -51,26 +51,27 @@
   --surface-container-high: #e2e4ec;
   --surface-container-highest: #dadbe4;
   --surface-variant: #e2e4ec;
-  
+
   --on-surface: #121a25;
   --on-surface-variant: #3c495b;
-  
+
   --primary: #004882;
   --primary-container: #a2c9ff;
   --on-primary: #ffffff;
   --on-primary-container: #002244;
-  
+
   --secondary: #595b61;
   --secondary-container: #d3d4da;
   --on-secondary-container: #1e2025;
-  
+
   --error: #ba1a1a;
   --error-container: #ffdad6;
-  
+
   --outline: #8c9098;
   --outline-variant: #c4c6cf;
 
-  --soft-shadow: 0 2px 8px rgba(0, 0, 0, 0.08); /* Lighter shadow for light mode */
+  --soft-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+  /* Lighter shadow for light mode */
 }
 
 /************************
@@ -130,8 +131,14 @@ button {
   transition: colors 0.2s ease;
 }
 
-.hide-scrollbar::-webkit-scrollbar { display: none; }
-.hide-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+.hide-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+.hide-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
 
 a {
   color: inherit;
@@ -156,22 +163,27 @@ a {
   justify-content: space-between;
   align-items: center;
   width: 100%;
-  padding: 1.5rem 3rem; /* px-12 py-6 */
+  padding: 1.5rem 3rem;
+  /* px-12 py-6 */
   background-color: transparent;
-  backdrop-filter: blur(24px); /* backdrop-blur-xl */
+  backdrop-filter: blur(24px);
+  /* backdrop-blur-xl */
 }
 
 .nav-logo {
-  font-size: 1.125rem; /* text-lg */
+  font-size: 1.125rem;
+  /* text-lg */
   font-weight: 400;
-  letter-spacing: -0.025em; /* tracking-tight */
+  letter-spacing: -0.025em;
+  /* tracking-tight */
   color: var(--on-surface);
 }
 
 .nav-actions {
   display: flex;
   align-items: center;
-  gap: 1.5rem; /* gap-6 */
+  gap: 1.5rem;
+  /* gap-6 */
 }
 
 .theme-btn {
@@ -180,14 +192,17 @@ a {
 }
 
 .theme-btn:hover {
-  color: var(--primary); /* hover:text-[#58a6ff] matching design */
+  color: var(--primary);
+  /* hover:text-[#58a6ff] matching design */
 }
 
 .view-bookmarks-btn {
   display: flex;
   align-items: center;
-  gap: 0.5rem; /* gap-2 */
-  font-size: 0.875rem; /* text-label-sm */
+  gap: 0.5rem;
+  /* gap-2 */
+  font-size: 0.875rem;
+  /* text-label-sm */
   font-weight: 500;
   color: var(--on-surface-variant);
 }
@@ -199,9 +214,18 @@ a {
 .main-content {
   flex-grow: 1;
   width: 100%;
-  max-width: 80rem; /* max-w-7xl */
+  max-width: 80rem;
+  /* max-w-7xl */
   margin: 0 auto;
-  padding: 3rem 3rem 6rem; /* px-12 pt-12 pb-24 */
+  padding: 3rem 3rem 6rem;
+  /* px-12 pt-12 pb-24 */
+}
+
+.loader-container {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  margin-bottom: 4rem; /* mb-16 */
 }
 
 .search-section {
@@ -213,12 +237,14 @@ a {
 .user-chips-scroll {
   display: flex;
   align-items: center;
-  gap: 0.75rem; /* gap-3 */
+  gap: 0.75rem;
+  /* gap-3 */
   overflow-x: auto;
   width: 100%;
   max-width: 600px;
   padding: 0.25rem 0;
-  margin-top: -2rem; /* Pulling up closer to search bar */
+  margin-top: -2rem;
+  /* Pulling up closer to search bar */
   margin-bottom: 3rem;
 }
 
@@ -229,15 +255,20 @@ a {
 .selected-user-header {
   display: flex;
   align-items: center;
-  gap: 1rem; /* gap-4 */
-  margin-bottom: 2rem; /* mb-8 */
+  gap: 1rem;
+  /* gap-4 */
+  margin-bottom: 2rem;
+  /* mb-8 */
 }
 
 .selected-user-avatar {
-  width: 3rem; /* w-12 */
-  height: 3rem; /* h-12 */
+  width: 3rem;
+  /* w-12 */
+  height: 3rem;
+  /* h-12 */
   border-radius: var(--radius-full);
-  box-shadow: 0 0 0 1px color-mix(in srgb, var(--outline-variant) 20%, transparent); /* ring-1 ring-outline-variant/20 */
+  box-shadow: 0 0 0 1px color-mix(in srgb, var(--outline-variant) 20%, transparent);
+  /* ring-1 ring-outline-variant/20 */
 }
 
 .selected-user-info {
