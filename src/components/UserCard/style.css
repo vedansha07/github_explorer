@@ -1,0 +1,39 @@
+.user-chip {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem; /* gap-2 */
+  padding: 0.375rem 0.75rem; /* px-3 py-1.5 */
+  background-color: var(--surface-container);
+  border-radius: var(--radius-full);
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+  flex-shrink: 0;
+}
+
+.user-chip:hover {
+  background-color: var(--surface-variant);
+}
+
+.user-chip.selected {
+  background-color: var(--surface-container-high);
+}
+
+.user-chip-avatar {
+  width: 1.5rem; /* w-6 */
+  height: 1.5rem; /* h-6 */
+  border-radius: var(--radius-full);
+  object-fit: cover;
+}
+
+.user-chip-name {
+  color: var(--on-surface-variant);
+  transition: color 0.2s ease;
+}
+
+.user-chip:hover .user-chip-name {
+  color: var(--primary);
+}
+
+.user-chip.selected .user-chip-name {
+  color: var(--primary);
+}

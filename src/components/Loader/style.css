@@ -1,0 +1,37 @@
+.loader-container {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  padding: 1.5rem;
+  background-color: var(--surface-container);
+  border-radius: var(--radius-xl);
+  max-width: 800px;
+  width: 100%;
+  margin: 1rem auto;
+}
+
+@keyframes skeleton-pulse {
+  0% { opacity: 0.5; }
+  50% { opacity: 1; }
+  100% { opacity: 0.5; }
+}
+
+.skeleton {
+  background-color: var(--surface-container-high);
+  border-radius: var(--radius-sm);
+  animation: skeleton-pulse 1.5s infinite ease-in-out;
+}
+
+.skeleton.title {
+  height: 1.5rem;
+  width: 40%;
+}
+
+.skeleton.line {
+  height: 1rem;
+  width: 100%;
+}
+
+.skeleton.line.short {
+  width: 70%;
+}
