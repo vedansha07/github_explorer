@@ -1,16 +1,44 @@
-# React + Vite
+# GitHub Explorer
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A responsive React application designed for searching GitHub users and exploring their public repositories. Built with a focus on performance and minimalist design, this application interfaces seamlessly with the GitHub REST API.
 
-Currently, two official plugins are available:
+## Core Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+*   **Debounced Search:** Efficiently queries the GitHub API with a 400ms delay to prevent rate limit exhaustion during rapid input.
+*   **Repository Exploration:** Detailed view of user repositories, extracting statistics including stars, forks, and primary languages.
+*   **Infinite Scroll:** Native implementation using IntersectionObserver to dynamically load additional repositories without manual pagination inputs.
+*   **Client-Side Filtering & Sorting:** Instantaneous repository sorting (by stars, forks, or updated time) and specific language filtering without superfluous network requests.
+*   **Persistent Bookmarks:** Allows users to save repositories offline. Bookmark states are maintained and persisted across sessions utilizing browser localStorage.
+*   **Unified Thematic Architecture:** Custom design token system built in Vanilla CSS, supporting fluid dynamic switching between Light and Dark modes.
 
-## React Compiler
+## Technical Stack
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+*   **Framework:** React functional components and hooks
+*   **Build Tool:** Vite
+*   **Styling:** Pure CSS (CSS Variables, Flexbox, CSS Grid)
+*   **API:** GitHub REST API v3
 
-## Expanding the ESLint configuration
+## Local Setup
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+### Prerequisites
+*   Node.js installed locally.
+
+### Installation
+
+1.  Clone the repository:
+    `git clone https://github.com/vedansha07/github_explorer.git`
+
+2.  Navigate to the project directory:
+    `cd github_explorer`
+
+3.  Install dependencies:
+    `npm install`
+
+4.  Configure Environment Variables:
+    Create a `.env` file in the root directory based on `.env.example` and insert your GitHub Personal Access Token to bypass standard rate limits.
+    `VITE_GITHUB_TOKEN=your_personal_access_token`
+
+5.  Start the development server:
+    `npm run dev`
+
+The application will be accessible locally at `http://localhost:5174/`.
